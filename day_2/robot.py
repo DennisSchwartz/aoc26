@@ -18,6 +18,7 @@ def travel_to_next_wp(target_wp: str, curr_pos: int) -> int:
     return dist, curr_pos
 
 def rearrange(program: str) -> str:
+    # Move the 'r' to the end (always 6), then reverse
     sort_f = (LOOP[1:] + LOOP[0])[::-1]
     rearr = sorted(program, key=lambda x: sort_f.index(x))
     return "".join(rearr)
